@@ -20,9 +20,13 @@ public class App {
 
         int sizeAfterPushes = stack.size();
         Dish peekedDish = stack.peek();
+        System.out.println(peekedDish.description);
 
         Dish poppedDish = stack.pop();
+        System.out.println(poppedDish.description);
+
         Dish anotherPoppedDish = stack.pop();
+        System.out.println(anotherPoppedDish.description);
 
         int finalSize = stack.size();
 
